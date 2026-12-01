@@ -1,6 +1,6 @@
 # MrPotato - starter UTS MAD (Ike Putri Jonefar, 22415050)
 
-**Status:** contoh implementasi Java untuk dipelajari, ditinjau, dan diselesaikan. XML dan pemetaan ID diperiksa secara statis; aplikasi native belum dibangun atau diuji di emulator. Tidak ada bukti Logcat Android asli. Aset PNG dan profil di dalam folder drawable adalah pengganti sementara yang dibuat untuk demonstrasi, bukan aset dosen/foto mahasiswa. Ganti keduanya sebelum pengumpulan. Tema hijau teal dipilih sementara karena aturan penentuan tema/layout dari NIM tidak tercantum dalam PDF.
+**Status:** Aplikasi MrPotato telah berhasil dikompilasi dan dijalankan pada emulator Android 17 API 37. Dokumentasi screenshot pengujian CheckBox, Logcat, tampilan lanskap, dan video demonstrasi telah dibuat. Pengembangan proyek menggunakan bantuan ChatGPT. Aset karakter dan avatar merupakan gambar pengganti. Tema hijau teal dipilih sementara karena aturan penentuan tema berdasarkan NIM belum tersedia. 
 
 ## A. Membuka proyek di Android Studio
 1. Ekstrak ZIP. Di Android Studio, instal SDK Platform Android 35 melalui SDK Manager dan pastikan Gradle JDK 17. Buat emulator melalui Device Manager (misalnya API 35) atau hubungkan ponsel yang mengaktifkan USB debugging.
