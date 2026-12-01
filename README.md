@@ -75,3 +75,12 @@ Unggah video asli ke Drive/YouTube unlisted dengan akses yang bisa dibuka dosen.
 Isi GitHub, hash, link video asli, bukti screenshot/Logcat, hasil pengujian dan refleksi sendiri pada draf laporan Word. Cantumkan bantuan AI secara jujur dan ikuti aturan dosen. Tanda tangani pernyataan orisinalitas hanya jika sesuai kenyataan. Ekspor PDF dengan nama `Laporan_UTS-MAD_22415050_IkePutriJonefar.pdf`. Unggah hanya PDF ke Classroom.
 
 Referensi: https://developer.android.com/guide/components/activities/activity-lifecycle ; https://developer.android.com/guide/topics/resources/providing-resources ; https://developer.android.com/reference/android/widget/CompoundButton.OnCheckedChangeListener ; https://developer.android.com/build/releases/agp-8-7-0-release-notes
+
+## Video Demonstrasi Aplikasi
+
+Video screen record pengujian aplikasi MrPotato:
+
+https://drive.google.com/file/d/1YjRr1BJkf-SwqbVfNFJ__rppv-ybCU7K/view
+
+Video mendemonstrasikan penggunaan CheckBox untuk menampilkan dan menyembunyikan bagian tubuh MrPotato serta penggunaan tombol Tampilkan Semua dan Sembunyikan Semua.
+
