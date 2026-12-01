@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MrPotato</string>
+    <string name="student_name">Ike Putri Jonefar</string>
+    <string name="student_nim">NIM: 22415050</string>
+    <string name="profile_desc">Foto profil mahasiswa</string>
+    <string name="body_desc">Badan MrPotato</string>
+    <string name="control_title">Bagian tubuh</string>
+    <string name="show_all">Tampilkan Semua</string>
+    <string name="hide_all">Sembunyikan Semua</string>
+    <string name="toast_show">%1$s ditampilkan</string>
+    <string name="toast_hide">%1$s disembunyikan</string>
+    <string name="toast_all_show">Semua bagian ditampilkan</string>
+    <string name="toast_all_hide">Semua bagian disembunyikan</string>
+    <string name="part_hat">Topi</string>
+    <string name="part_nose">Hidung</string>
+    <string name="part_arms">Tangan</string>
+    <string name="part_eyes">Mata</string>
+    <string name="part_glasses">Kacamata</string>
+    <string name="part_eyebrows">Alis</string>
+    <string name="part_ears">Telinga</string>
+    <string name="part_mouth">Mulut</string>
+    <string name="part_mustache">Kumis</string>
+    <string name="part_shoes">Sepatu</string>
+</resources>

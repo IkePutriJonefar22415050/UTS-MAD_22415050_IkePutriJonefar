@@ -1,0 +1,36 @@
+<resources>
+    <style name="Theme.MrPotato" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/status</item>
+        <item name="android:navigationBarColor">@color/status</item>
+        <item name="android:windowBackground">@color/page</item>
+    </style>
+    <style name="PotatoLayer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="PartCheck">
+        <item name="android:layout_width">@dimen/zero</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:minHeight">@dimen/check_height</item>
+        <item name="android:textSize">@dimen/label</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:checked">true</item>
+        <item name="android:saveEnabled">false</item>
+    </style>
+    <style name="ActionButton" parent="android:style/Widget.Material.Button">
+        <item name="android:layout_width">@dimen/zero</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">@dimen/button_text</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/on_accent</item>
+        <item name="android:backgroundTint">@color/accent</item>
+    </style>
+</resources>

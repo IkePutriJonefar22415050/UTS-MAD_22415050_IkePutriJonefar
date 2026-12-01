@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:background="@color/page" android:padding="@dimen/padding" android:gravity="top">
+<LinearLayout android:id="@+id/mainColumn" android:layout_width="@dimen/zero" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:textSize="@dimen/title" android:textStyle="bold" android:textColor="@color/ink" />
+<LinearLayout android:id="@+id/identityRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="@dimen/gap" android:background="@color/surface" android:padding="@dimen/gap">
+    <ImageView android:id="@+id/imgProfil" android:layout_width="@dimen/profile" android:layout_height="@dimen/profile" android:src="@drawable/profil" android:contentDescription="@string/profile_desc" android:scaleType="centerCrop" />
+    <LinearLayout android:id="@+id/identityText" android:layout_width="@dimen/zero" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="@dimen/gap">
+        <TextView android:id="@+id/tvNama" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/student_name" android:textColor="@color/ink" android:textStyle="bold" android:textSize="@dimen/name" />
+        <TextView android:id="@+id/tvNim" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/student_nim" android:textColor="@color/muted" android:textSize="@dimen/meta" />
+    </LinearLayout>
+</LinearLayout>
+<FrameLayout android:id="@+id/potatoFrame" android:layout_width="match_parent" android:layout_height="@dimen/zero" android:layout_weight="1" android:minHeight="@dimen/canvas_min" android:layout_marginTop="@dimen/gap" android:background="@color/surface" android:contentDescription="@string/body_desc">
+<ImageView android:id="@+id/imgShoes" style="@style/PotatoLayer" android:src="@drawable/shoes" />
+<ImageView android:id="@+id/imgArms" style="@style/PotatoLayer" android:src="@drawable/arms" />
+<ImageView android:id="@+id/imgEars" style="@style/PotatoLayer" android:src="@drawable/ears" />
+<ImageView android:id="@+id/imgBody" style="@style/PotatoLayer" android:src="@drawable/body" />
+<ImageView android:id="@+id/imgEyes" style="@style/PotatoLayer" android:src="@drawable/eyes" />
+<ImageView android:id="@+id/imgEyebrows" style="@style/PotatoLayer" android:src="@drawable/eyebrows" />
+<ImageView android:id="@+id/imgNose" style="@style/PotatoLayer" android:src="@drawable/nose" />
+<ImageView android:id="@+id/imgMouth" style="@style/PotatoLayer" android:src="@drawable/mouth" />
+<ImageView android:id="@+id/imgMustache" style="@style/PotatoLayer" android:src="@drawable/mustache" />
+<ImageView android:id="@+id/imgGlasses" style="@style/PotatoLayer" android:src="@drawable/glasses" />
+<ImageView android:id="@+id/imgHat" style="@style/PotatoLayer" android:src="@drawable/hat" />
+</FrameLayout>
+<ScrollView android:id="@+id/controlScroll" android:layout_width="match_parent" android:layout_height="@dimen/zero" android:layout_weight="1.25" android:layout_marginTop="@dimen/gap" android:fillViewport="false">
+<LinearLayout android:id="@+id/controlPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/surface" android:padding="@dimen/gap">
+    <TextView android:id="@+id/tvControls" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/control_title" android:textSize="@dimen/label" android:textStyle="bold" android:textColor="@color/ink" />
+    <LinearLayout android:id="@+id/checkRow1" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <CheckBox android:id="@+id/cbHat" style="@style/PartCheck" android:text="@string/part_hat" />
+    <CheckBox android:id="@+id/cbNose" style="@style/PartCheck" android:text="@string/part_nose" />
+</LinearLayout>
+<LinearLayout android:id="@+id/checkRow2" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <CheckBox android:id="@+id/cbArms" style="@style/PartCheck" android:text="@string/part_arms" />
+    <CheckBox android:id="@+id/cbEyes" style="@style/PartCheck" android:text="@string/part_eyes" />
+</LinearLayout>
+<LinearLayout android:id="@+id/checkRow3" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <CheckBox android:id="@+id/cbGlasses" style="@style/PartCheck" android:text="@string/part_glasses" />
+    <CheckBox android:id="@+id/cbEyebrows" style="@style/PartCheck" android:text="@string/part_eyebrows" />
+</LinearLayout>
+<LinearLayout android:id="@+id/checkRow4" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <CheckBox android:id="@+id/cbEars" style="@style/PartCheck" android:text="@string/part_ears" />
+    <CheckBox android:id="@+id/cbMouth" style="@style/PartCheck" android:text="@string/part_mouth" />
+</LinearLayout>
+<LinearLayout android:id="@+id/checkRow5" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <CheckBox android:id="@+id/cbMustache" style="@style/PartCheck" android:text="@string/part_mustache" />
+    <CheckBox android:id="@+id/cbShoes" style="@style/PartCheck" android:text="@string/part_shoes" />
+</LinearLayout>
+
+    <LinearLayout android:id="@+id/actionRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnShowAll" style="@style/ActionButton" android:text="@string/show_all" />
+        <Button android:id="@+id/btnHideAll" style="@style/ActionButton" android:text="@string/hide_all" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>
+</LinearLayout>
+</LinearLayout>

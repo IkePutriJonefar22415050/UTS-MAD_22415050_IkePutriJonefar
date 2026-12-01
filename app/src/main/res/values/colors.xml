@@ -1,0 +1,10 @@
+<resources>
+    <color name="page">#F5F8F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#173B35</color>
+    <color name="muted">#49655E</color>
+    <color name="accent">#176C5D</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="status">#115347</color>
+    <color name="line">#D7E5DF</color>
+</resources>
